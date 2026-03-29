@@ -1,0 +1,30 @@
+{
+    "manifest_version": 3,
+    "name": "Highlight Vault",
+    "version": "1.0.0",
+    "description": "Save text highlights from any webpage and summarizes with AI Model.",
+    "permissions": [
+        "storage",
+        "activeTab",
+        "scripting"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "css": [
+                "content.css"
+            ]
+        }
+    ]
+}
